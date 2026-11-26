@@ -7,6 +7,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/shopify-website-development-packages-india',
     '/woocommerce-development-d2c-india',
     '/ecommerce-app-development-agency',
+    '/android-app-development',
     '/ecommerce-growth-conversion-optimization',
     '/about-digital-thriv',
     '/customer-reviews',
@@ -18,6 +19,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return routes.map((route, index) => ({
     url: `${APP_CONFIG.websiteUrl}${route}`,
     changeFrequency: index < 7 ? 'weekly' as const : 'yearly' as const,
-    priority: index === 0 ? 1 : index < 5 ? 0.9 : index < 7 ? 0.7 : 0.2,
+    priority: index === 0 ? 1 : index < 6 ? 0.9 : index < 8 ? 0.7 : 0.2,
   }));
 }
